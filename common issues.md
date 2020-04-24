@@ -2,11 +2,11 @@
 
 ## Error -1073807343 occurred at Property Node
 
-One or both of the Arduinos are not configured. See "3. Configure the Arduinos" on page 7 for steps on how to resolve this issue.
+One or both of the Arduinos are not configured. See "3. Configure the Arduinos" in the Getting Started page for steps on how to resolve this issue.
 
 ## Error -201003 occurred at DAQmx Create Channel
 
-The DAQ is not configured.  See "2. Configure the DAQ" on page 5 for steps on how to resolve this issue.
+The DAQ is not configured.  See "2. Configure the DAQ" in the Getting Started page for steps on how to resolve this issue.
 
 
 ## Error -224606 Internal Software Error in MIO
